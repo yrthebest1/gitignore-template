@@ -1,0 +1,42 @@
+# [Python 표준 .gitignore 템플릿]
+
+# 1. 바이트코드 (컴파일된 파일)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. 가상 환경 (Virtual Environments) - 용량이 매우 크므로 필수 제외
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# 3. 배포 및 빌드 결과물
+dist/
+build/
+*.egg-info/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# 4. 주피터 노트북 (Jupyter Notebook)
+.ipynb_checkpoints
+
+# 5. 라이브러리/패키지 관련
+# pip로 설치한 패키지들이 모이는 폴더
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 6. IDE 및 운영체제 설정 파일
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 7. 환경 변수 설정 파일 (비밀번호, API 키 포함될 수 있음 - 보안 필수)
+.env
+*.env
