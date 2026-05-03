@@ -1,0 +1,37 @@
+# ===== Gradle =====
+.gradle/
+build/
+**/build/
+
+# ===== Local config (환경마다 다름) =====
+local.properties
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+*.iws
+
+# ===== Kotlin =====
+*.kotlin_module
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Keystore (절대 올리면 안 됨) =====
+*.jks
+*.keystore
+
+# ===== Firebase / Google Services (필요 시만) =====
+# google-services.json
+
+# ===== NDK / C++ =====
+.externalNativeBuild/
+.cxx/
+
+# ===== Generated files =====
+captures/
+outputs/
